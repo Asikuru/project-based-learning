@@ -3,7 +3,7 @@ const input = form.querySelector("input");
 const msg = form.querySelector(".msg");
 const list = document.querySelector(".ajax-section .cities");
 
-const apiKey = "YOUR_OWN_KEY";
+const apiKey = "5b89537045dbc962aff4edac3b44025a ";
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
